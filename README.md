@@ -628,7 +628,7 @@ If you use this project in your research, please cite:
 ```bibtex
 @software{rosetta_transformer_2025,
   title={Rosetta Transformer for Antiquity: Neural Machine Translation for Ancient Languages},
-  author={Your Name},
+  author={AyhamJo7},
   year={2025},
   url={https://github.com/AyhamJo7/Rosetta-Transformer-for-Antiquity}
 }
