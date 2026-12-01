@@ -1,7 +1,7 @@
 # Dockerfile.cuda
 
 # Use an official NVIDIA CUDA runtime as a parent image
-FROM nvidia/cuda:11.8.0-cudnn8-runtime-ubuntu20.04
+FROM nvidia/cuda:12.2.2-cudnn8-runtime-ubuntu20.04
 
 # Set the working directory in the container
 WORKDIR /app
